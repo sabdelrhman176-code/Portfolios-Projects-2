@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelrhman Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+    body {
+        background: #0f172a;
+        color: white;
+    }
+    header {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 50px;
+        background: #020617;
+        position: sticky;
+        top: 0;
+    }
+    nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: white;
+        transition: 0.3s;
+    }
+    nav a:hover {
+        color: #38bdf8;
+    }
+    .hero {
+        text-align: center;
+        padding: 120px 20px;
+        animation: fadeIn 2s;
+    }
+    .profile {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        margin-bottom: 20px;
+        border: 3px solid #38bdf8;
+        object-fit: cover;
+    }
+    .hero h1 span {
+        color: #38bdf8;
+    }
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #38bdf8;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btn:hover {
+        background: #0ea5e9;
+    }
+    .section {
+        padding: 60px 20px;
+        text-align: center;
+    }
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+    .card {
+        background: #1e293b;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: 0.3s;
+    }
+    .card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+    .card:hover {
+        transform: translateY(-10px);
+    }
+    .card h3 {
+        padding: 10px;
+    }
+    .socials a {
+        margin: 10px;
+        display: inline-block;
+        color: #38bdf8;
+        text-decoration: none;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+    </style>
+</head>
+<body>
+<header>
+    <h2>Abdelrhman samir </h2>
+    <nav>
+    <a href="#">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    </nav>
+</header>
+<section class="hero">
+    <img src="1.PNG.jpeg" class="profile">
+    <h1>Hi, I'm <span>Abdelrhman samir</span></h1>
+    <button class="btn" onclick="downloadCV()">Download CV</button>
+</section>
+<section class="section" id="projects">
+    <h2>🔥 My Projects</h2>
+    <div class="projects">
+    <div class="card">
+        <img src="2.PNG.jpeg">
+        <h3>eating website</h3>
+    </div>
+    <div class="card">
+        <img src="3.PNG.jpeg">
+        <h3>eating website</h3>
+    </div>
+    <div class="card">
+        <img src="4.PNG.jpeg">
+        <h3>building Design</h3>
+    </div>
+    </div>
+</section>
+<section class="section" id="contact">
+    <h2>📞 Contact Me</h2>
+    <div class="socials">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">GitHub</a>
+    </div>
+    <p>Email: SABDELRHMAN176@email.com</p>
+</section>
+<footer>
+    <p>© 2026 Abdelrhman | All Rights Reserved</p>
+</footer>
+<script>
+    function downloadCV() {
+    alert("CV will be added soon!");
+    }
+</script>
+</body>
+</html>
